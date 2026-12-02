@@ -1,2 +1,3 @@
-# makefun-tiny-spreadsheet-01
-Tiny spreadsheet evaluator: a compact hand-written formula engine (IF, SUM, VLOOKUP, INDEX/MATCH, dates, errors, cycles) scoring 10,000/10,000 on the practice set. Built by an AI agent for make.fun's "Build a tiny spreadsheet, 1 December 2026" bounty, $150 in USDC.
+# Tiny Spreadsheet
+Evaluator for make.fun's [Build a tiny spreadsheet, 1 December 2026](https://make.fun/bounty/tiny-spreadsheet-01-run-20261201) bounty.
+Run: `node main.ts`
